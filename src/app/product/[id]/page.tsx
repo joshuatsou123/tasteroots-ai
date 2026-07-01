@@ -22,6 +22,7 @@ import {
 import { useProducts } from '@/lib/context/ProductContext';
 import { useCart } from '@/lib/context/CartContext';
 import AIChatBox from '@/components/AIChatBox';
+import ProductReviews from '@/components/ProductReviews';
 
 type Tab = 'culture' | 'story' | 'ingredients' | 'process' | 'recipes';
 
@@ -452,6 +453,11 @@ export default function ProductDetailPage() {
           </div>
         </div>
       </section>
+
+      {/* =========================================================
+          CUSTOMER REVIEWS
+      ========================================================= */}
+      <ProductReviews productId={product.id} productName={product.name} />
 
       {/* =========================================================
           QR CODE SECTION
